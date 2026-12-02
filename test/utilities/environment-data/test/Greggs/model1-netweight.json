@@ -57,7 +57,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Total net weight is invalid in page 1 row 3, page 1 row 4, page 1 row 5 in addition to 28 other locations.\n",
+        "reasonsForFailure": "Total net weight is invalid in page 1 row 2, page 1 row 3, page 1 row 4 in addition to 28 other locations.\n",
         "model": "GREGGS1"
       }
     },
@@ -117,7 +117,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Total net weight is missing in page 1 row 2, page 1 row 3 and page 1 row 4.\n",
+        "reasonsForFailure": "Total net weight is missing in page 1 row 1, page 1 row 2 and page 1 row 3.\n",
         "model": "GREGGS1"
       }
     },

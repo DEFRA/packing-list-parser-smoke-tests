@@ -412,6 +412,30 @@
         }
       },
       {
+        "testName": "GREGGS1 | Happypath Pass",
+        "inputs": {
+          "fileName": "happypath-pass.pdf",
+          "applicationId": "1816179456391"
+        },
+        "expectedResults": {
+          "approvalStatus": "approved",
+          "reasonsForFailure": null,
+          "model": "GREGGS1"
+        }
+      },
+      {
+        "testName": "GREGGS1 | Incorrect MandatoryData MultipleRowsWithMultipleLocations All Fail",
+        "inputs": {
+          "fileName": "incorrect-mandatorydata-multiplerowswithmultiplelocations-all-fail.pdf",
+          "applicationId": "1816179456397"
+        },
+        "expectedResults": {
+          "approvalStatus": "rejected_other",
+          "reasonsForFailure": "Total net weight is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\n",
+          "model": "GREGGS1"
+        }
+      },
+      {
         "testName": "ICELAND2 | Happy Path Pass",
         "inputs": {
           "fileName": "happypath-pass.csv",
