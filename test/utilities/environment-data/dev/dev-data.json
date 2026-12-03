@@ -431,7 +431,7 @@
         },
         "expectedResults": {
           "approvalStatus": "rejected_other",
-          "reasonsForFailure": "Total net weight is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\n",
+          "reasonsForFailure": "No of packages is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\nTotal net weight is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\n",
           "model": "GREGGS1"
         }
       },
