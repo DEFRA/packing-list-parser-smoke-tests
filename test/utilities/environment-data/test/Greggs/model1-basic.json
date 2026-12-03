@@ -9,7 +9,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Identifier is missing in page 1 row 21, page 1 row 2, page 1 row 3 in addition to 36 other locations.\nProduct description is missing in page 1 row 2, page 1 row 4, page 1 row 6 in addition to 22 other locations.\nTotal net weight is missing in page 1 row 1, page 1 row 2, page 1 row 3 in addition to 36 other locations.\n",
+        "reasonsForFailure": "No product line data found.",
         "model": "GREGGS1"
       }
     },
@@ -57,7 +57,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Total net weight is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\n",
+        "reasonsForFailure": "No of packages is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\nTotal net weight is invalid in page 1 row 2, page 1 row 3 and page 1 row 4.\n",
         "model": "GREGGS1"
       }
     },
@@ -165,7 +165,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Product description is missing in page 1 row 2.\n",
+        "reasonsForFailure": "Product description is missing in page 1 row 1, page 1 row 2 and page 1 row 3.\n",
         "model": "GREGGS1"
       }
     },
@@ -177,7 +177,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Identifier is missing in page 1 row 4.\nTotal net weight is missing in page 1 row 3.\n",
+        "reasonsForFailure": "Identifier is missing in page 1 row 4.\nProduct description is missing in page 1 row 1.\nNo of packages is missing in page 1 row 2.\nTotal net weight is missing in page 1 row 3.\n",
         "model": "GREGGS1"
       }
     },
@@ -261,7 +261,7 @@
       },
       "expectedResults": {
         "approvalStatus": "rejected_other",
-        "reasonsForFailure": "Identifier is missing in page 1 row 1, page 1 row 2, page 1 row 3 in addition to 36 other locations.\nProduct description is missing in page 1 row 2, page 1 row 4, page 1 row 6 in addition to 22 other locations.\nTotal net weight is missing in page 1 row 1, page 1 row 2, page 1 row 3 in addition to 36 other locations.\nNIRMS/Non-NIRMS goods not specified in page 1 row 1, page 1 row 2, page 1 row 3 in addition to 36 other locations.\n",
+        "reasonsForFailure": "No product line data found.",
         "model": "GREGGS1"
       }
     }
