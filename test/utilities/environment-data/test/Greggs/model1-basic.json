@@ -190,6 +190,7 @@
       "expectedResults": {
         "approvalStatus": "rejected_other",
         "reasonsForFailure": "Total net weight is missing in page 1 row 1, page 1 row 2 and page 1 row 3.\n",
+        "reasonsForFailure": "Total net weight is missing in page 1 row 1, page 1 row 2 and page 1 row 3.\n",
         "model": "GREGGS1"
       }
     },
